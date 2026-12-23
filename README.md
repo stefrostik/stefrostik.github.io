@@ -8,6 +8,16 @@ Static pages for all apps: help, privacy policy and terms. No build step, no coo
 - `404.html`: shown for a wrong address
 - `.nojekyll`: tells GitHub Pages to publish the files as they are
 
+## Change the site
+
+This repository is the only source of https://stefrostik.github.io/. Everything pushed to `main` goes online within a few minutes, so look at it first:
+
+```bash
+python3 -m http.server 8765
+```
+
+Then open http://127.0.0.1:8765/. Change the English and the Ukrainian page together. When a privacy policy or the terms change, update their date too.
+
 ## Add an app
 
 1. Copy an app folder and rename it. Keep the name forever: released apps link to it.
