@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Wash &amp; Detailing 3D</title>
+<meta name="description" content="A fully 3D car wash and detailing game for iPhone and iPad. From city car to pickup: 22 cleaning stages, coloured foam and a garage you style yourself. Free and offline.">
+<link rel="canonical" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/">
+<link rel="alternate" hreflang="en" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/">
+<link rel="alternate" hreflang="uk" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/uk/">
+<meta property="og:title" content="Car Wash &amp; Detailing 3D">
+<meta property="og:description" content="A fully 3D car wash and detailing game for iPhone and iPad. From city car to pickup: 22 cleaning stages, coloured foam and a garage you style yourself. Free and offline.">
+<meta property="og:image" content="https://stefrostik.github.io/ios-car-wash-3d-simulator/img/share.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../ios-car-wash-3d-simulator/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="index.html"><img src="icon.png" alt="" width="42" height="42">Car Wash &amp; Detailing 3D</a>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">The game</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="uk/index.html" lang="uk" hreflang="uk">Українською</a></nav>
+</header>
+<main>
+<div class="hero" id="wash">
+<img src="img/wash-clean.webp" width="1800" height="857" alt="A blue rally car in the wash bay, polished and clean" id="clean">
+<canvas id="mud" width="1800" height="857" aria-hidden="true"></canvas>
+<button type="button" id="washall" hidden data-dirty="Make it dirty again">Wash it for me</button>
+</div>
+<section class="intro">
+<h1>Go on, rub the mud off</h1>
+<p>The picture above works like the game: the dirt comes off exactly where you rub. Car Wash &amp; Detailing 3D is a calm, realistic, fully 3D detailing game for iPhone and iPad, where you wash cars, clean them inside and polish them until they shine.</p>
+<p class="soon">Coming soon to the App Store</p>
+<!-- After the release: replace the line above with a link to the App Store page. -->
+</section>
+
+<section class="band">
+<h2>Up close, it gets good</h2><p>Mud, water and wax each look and behave in their own way. Zoom in and watch.</p>
+<div class="around photo">
+<figure><img src="img/close-mud.webp" width="960" height="640" loading="lazy" alt="Thick dried mud over the wheel and doors of a rally car"><figcaption>Mud sits thick on the sills and wheels.</figcaption></figure>
+<figure><img src="img/close-jet.webp" width="960" height="640" loading="lazy" alt="A water jet washing thick mud off a purple sport SUV"><figcaption>The jet takes the mud off, and the purple comes back.</figcaption></figure>
+<figure><img src="img/close-foam.webp" width="960" height="640" loading="lazy" alt="Pink foam sprayed over the side of a purple sport SUV"><figcaption>Cover it in foam, in white, pink, blue or lime.</figcaption></figure>
+<figure><img src="img/close-floor.webp" width="960" height="640" loading="lazy" alt="A blue rally car half covered in foam, with foam and puddles on the floor"><figcaption>Rinse, and foam and water run across the floor.</figcaption></figure>
+<figure><img src="img/close-drops.webp" width="960" height="640" loading="lazy" alt="Water drops on the glossy paint of a purple sport SUV"><figcaption>Drops stand on the polished paint until you wipe them off.</figcaption></figure>
+<figure><img src="img/close-shine.webp" width="960" height="640" loading="lazy" alt="The whole blue rally car, polished to a mirror shine"><figcaption>Then step back for the final look.</figcaption></figure>
+</div>
+</section>
+
+<section class="band night">
+<h2>Fully 3D, from every side</h2><p>In the game, the car is not a flat picture. It is a complete 3D model: turn it all the way round with two fingers, zoom out to see the whole bay, or zoom in close on the part you are cleaning. Here is the rally car’s model in the showroom.</p>
+<div class="around">
+<figure><img src="img/view-front34.webp" width="1200" height="600" loading="lazy" alt="From the front corner"><figcaption>From the front corner</figcaption></figure>
+<figure><img src="img/view-rear34.webp" width="1200" height="600" loading="lazy" alt="From the back corner"><figcaption>From the back corner</figcaption></figure>
+<figure><img src="img/view-side.webp" width="800" height="400" loading="lazy" alt="From the side"><figcaption>From the side</figcaption></figure>
+<figure><img src="img/view-nose.webp" width="800" height="400" loading="lazy" alt="Close to the front"><figcaption>Close to the front</figcaption></figure>
+<figure><img src="img/view-wheel.webp" width="800" height="400" loading="lazy" alt="Close to the wheel"><figcaption>Close to the wheel</figcaption></figure>
+</div>
+</section>
+
+<section class="band night pick" id="pick">
+<h2>Pick your favourite, they are all yours</h2><p>From a small city car to a big pickup, every car is open from the start, in a choice of colours. Try three of them here and meet the rest in the game.</p>
+<div class="types" role="group" aria-label="Car"><button type="button" data-car="sportsuv" aria-pressed="true">Sport SUV</button><button type="button" data-car="rally" aria-pressed="false">Rally car</button><button type="button" data-car="coupe" aria-pressed="false">Sports car</button></div>
+<img src="img/car-sportsuv-royal_purple.webp" width="1000" height="503" loading="lazy" alt="Sport SUV" id="carpic">
+<div class="paints" role="group" aria-label="Colour"></div>
+</section>
+
+<section class="band">
+<h2>Every interior is different</h2><p>Collect the rubbish, vacuum the crumbs, foam the leather, wipe the dashboard and clear the glass. Look around the whole cabin while you work.</p>
+<div class="grid mix">
+<figure><img src="img/cabin-leather.webp" width="1400" height="770" loading="lazy" alt="A foam brush cleaning a purple leather seat"><figcaption>Foam brings back the purple leather in the sport SUV.</figcaption></figure>
+<figure><img src="img/cabin-vacuum.webp" width="1200" height="800" loading="lazy" alt="A vacuum cleaner on a rally seat with yellow harness belts"><figcaption>Every crumb goes, even around the harness.</figcaption></figure>
+<figure><img src="img/cabin-rally.webp" width="1026" height="684" loading="lazy" alt="The rally car’s clean dashboard with yellow details and a roll cage"><figcaption>A roll cage and yellow stitching in the rally car.</figcaption></figure>
+</div>
+</section>
+
+<section class="band mist">
+<h2>Then open the bonnet</h2><p>Every car has its own engine bay too. Clear the leaves, cover the electrics, degrease, brush, rinse, dry and dress the plastic. Drag the slider.</p>
+<div class="compare" id="compare">
+<img src="img/engine-before.webp" width="1600" height="887" loading="lazy" alt="A blue engine bay covered in dust, grease and leaves">
+<img src="img/engine-after.webp" width="1600" height="887" loading="lazy" alt="The same engine bay, clean, with a yellow engine">
+<input type="range" min="0" max="100" value="50" aria-label="Compare the engine bay before and after cleaning">
+</div>
+<div class="ends" aria-hidden="true"><span>Before</span><span>After</span></div>
+</section>
+
+<section class="band">
+<h2>Make the garage your own</h2><p>Every job earns stars. Spend them in the star shop on 30 things: coloured foams, better brushes, an electric polisher, ceramic wax, new jobs, and a new look for the whole garage. Floors, ceiling lamps and light scenes also change the reflections on the car. Here are four looks; the rest are for you to unlock.</p>
+<div class="grid four">
+<figure><img src="img/scene-neon.webp" width="900" height="600" loading="lazy" alt="Neon night"><figcaption>Neon night</figcaption></figure>
+<figure><img src="img/scene-golden.webp" width="900" height="600" loading="lazy" alt="Golden hour"><figcaption>Golden hour</figcaption></figure>
+<figure><img src="img/floor-checker.webp" width="900" height="600" loading="lazy" alt="Black and white"><figcaption>Black and white</figcaption></figure>
+<figure><img src="img/ceiling-star.webp" width="900" height="600" loading="lazy" alt="Star ceiling"><figcaption>Star ceiling</figcaption></figure>
+</div>
+</section>
+
+<section class="band mist">
+<h2>Hold it your way</h2><p>On iPhone, play sideways, upright, or let the game follow the phone. You choose in the settings, even in the middle of a wash. On iPad, the game simply follows how you hold it.</p>
+<div class="screens">
+<figure><img src="img/screen-landscape.webp" width="1100" height="506" loading="lazy" alt="The game on an iPhone held sideways: a sport SUV covered in foam"><figcaption>iPhone, sideways</figcaption></figure>
+<figure><img src="img/screen-portrait.webp" width="640" height="1391" loading="lazy" alt="The game on an iPhone held upright: the inside of a rally car"><figcaption>iPhone, upright</figcaption></figure>
+<figure><img src="img/screen-ipad.webp" width="1100" height="825" loading="lazy" alt="The game on an iPad: an orange sports car, clean and shiny"><figcaption>iPad, more room for the car</figcaption></figure>
+<figure><img src="img/screen-settings.webp" width="640" height="1391" loading="lazy" alt="The settings page with sound, difficulty, left-handed mode and screen direction"><figcaption>Sound, difficulty and screen, all on one page</figcaption></figure>
+</div>
+</section>
+
+<section class="facts">
+<h2>Good to know</h2>
+<dl>
+<dt>Price</dt><dd>Free, with no purchases in the game. Stars are earned by playing and never sold for money.</dd>
+<dt>Stages</dt><dd>22 in three jobs: ten outside, five inside, seven under the bonnet.</dd>
+<dt>Sound and touch</dt><dd>Every tool has its own sound and, on iPhone, vibration, with calm music and a voice that guides you.</dd>
+<dt>Your pace</dt><dd>No countdown. Easy, normal or hard, and a hint that flies to the spot you missed.</dd>
+<dt>For everyone</dt><dd>Left-handed mode and subtitles.</dd>
+<dt>Offline</dt><dd>No internet connection or account needed.</dd>
+<dt>Privacy</dt><dd>No data collected. <a href="privacy.html">Read the privacy policy</a>.</dd>
+<dt>Languages</dt><dd>English and Ukrainian.</dd>
+<dt>Needs</dt><dd>iPhone or iPad with iOS 17 or later.</dd>
+</dl>
+</section>
+<script>
+var CARS = {"sportsuv":[["royal_purple","#5c2b96"],["sunset_orange","#b8480f"],["pearl_white","#e6e4de"],["jet_black","#0b0c0e"]],"rally":[["rally_blue","#1b4aa3"],["racing_yellow","#d9a406"],["pearl_white","#e6e4de"],["deep_red","#8e0e12"]],"coupe":[["sunset_orange","#b8480f"],["deep_red","#8e0e12"],["racing_yellow","#d9a406"],["ocean_blue","#2a4c88"]]}, PAINTS = {"pearl_white":"Pearl white","jet_black":"Black","ocean_blue":"Ocean blue","deep_red":"Deep red","sunset_orange":"Sunset orange","racing_yellow":"Racing yellow","royal_purple":"Purple","rally_blue":"Rally blue"}, IMG = "img/";
+</script>
+<script src="game.js"></script>
+</main>
+<footer class="foot"><p>© 2026 Ros Stef</p><p><a href="mailto:rosstefbin@icloud.com">rosstefbin@icloud.com</a></p><p><a href="../index.html">All apps</a></p></footer>
+</body>
+</html>

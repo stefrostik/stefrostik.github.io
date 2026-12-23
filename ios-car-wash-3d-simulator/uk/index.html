@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Wash &amp; Detailing 3D</title>
+<meta name="description" content="Повністю тривимірна гра про мийку й детейлінг авто для iPhone та iPad. Від міського авто до пікапа: 22 етапи, кольорова піна й гараж на ваш смак. Безплатно й офлайн.">
+<link rel="canonical" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/uk/">
+<link rel="alternate" hreflang="en" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/">
+<link rel="alternate" hreflang="uk" href="https://stefrostik.github.io/ios-car-wash-3d-simulator/uk/">
+<meta property="og:title" content="Car Wash &amp; Detailing 3D">
+<meta property="og:description" content="Повністю тривимірна гра про мийку й детейлінг авто для iPhone та iPad. Від міського авто до пікапа: 22 етапи, кольорова піна й гараж на ваш смак. Безплатно й офлайн.">
+<meta property="og:image" content="https://stefrostik.github.io/ios-car-wash-3d-simulator/img/share.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../ios-car-wash-3d-simulator/icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="index.html"><img src="../icon.png" alt="" width="42" height="42">Car Wash &amp; Detailing 3D</a>
+<nav aria-label="Сторінки"><a href="index.html" aria-current="page">Про гру</a><a href="support.html">Підтримка</a><a href="privacy.html">Конфіденційність</a><a href="terms.html">Умови</a><a href="../index.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<div class="hero" id="wash">
+<img src="../img/wash-clean.webp" width="1800" height="857" alt="Синє ралійне авто в мийному боксі, чисте й відполіроване" id="clean">
+<canvas id="mud" width="1800" height="857" aria-hidden="true"></canvas>
+<button type="button" id="washall" hidden data-dirty="Забруднити знову">Помийте за мене</button>
+</div>
+<section class="intro">
+<h1>Ану, зітріть бруд</h1>
+<p>Картинка вгорі працює як гра: бруд зникає саме там, де ви трете. Car Wash &amp; Detailing 3D — спокійна, реалістична, повністю тривимірна гра для iPhone та iPad. Мийте авто, чистьте їх усередині й поліруйте до блиску.</p>
+<p class="soon">Незабаром в App Store</p>
+<!-- After the release: replace the line above with a link to the App Store page. -->
+</section>
+
+<section class="band">
+<h2>Зблизька ще цікавіше</h2><p>Бруд, вода й віск мають власний вигляд і поводяться по-різному. Наблизьте й роздивіться.</p>
+<div class="around photo">
+<figure><img src="../img/close-mud.webp" width="960" height="640" loading="lazy" alt="Товстий засохлий бруд на колесі й дверях ралійного авто"><figcaption>Бруд густо лежить на порогах і колесах.</figcaption></figure>
+<figure><img src="../img/close-jet.webp" width="960" height="640" loading="lazy" alt="Струмінь води змиває товстий бруд із фіолетового спортивного SUV"><figcaption>Струмінь змиває бруд, і фіолетовий колір повертається.</figcaption></figure>
+<figure><img src="../img/close-foam.webp" width="960" height="640" loading="lazy" alt="Рожева піна на боці фіолетового спортивного SUV"><figcaption>Вкрийте авто піною: білою, рожевою, блакитною чи лаймовою.</figcaption></figure>
+<figure><img src="../img/close-floor.webp" width="960" height="640" loading="lazy" alt="Синє ралійне авто наполовину в піні, на підлозі піна й калюжі"><figcaption>Ополосніть, і піна з водою потечуть по підлозі.</figcaption></figure>
+<figure><img src="../img/close-drops.webp" width="960" height="640" loading="lazy" alt="Краплі води на блискучій фарбі фіолетового спортивного SUV"><figcaption>Краплі стоять на полірованій фарбі, доки ви їх не витрете.</figcaption></figure>
+<figure><img src="../img/close-shine.webp" width="960" height="640" loading="lazy" alt="Синє ралійне авто повністю, відполіроване до дзеркального блиску"><figcaption>А тоді віддаліть і гляньте на результат.</figcaption></figure>
+</div>
+</section>
+
+<section class="band night">
+<h2>Повністю 3D, з усіх боків</h2><p>У грі авто не пласка картинка, а ціла тривимірна модель: повертайте його двома пальцями по колу, віддаляйте, щоб бачити весь бокс, або наближайте місце, яке чистите. Ось модель ралійного авто в шоурумі.</p>
+<div class="around">
+<figure><img src="../img/view-front34.webp" width="1200" height="600" loading="lazy" alt="Спереду збоку"><figcaption>Спереду збоку</figcaption></figure>
+<figure><img src="../img/view-rear34.webp" width="1200" height="600" loading="lazy" alt="Ззаду збоку"><figcaption>Ззаду збоку</figcaption></figure>
+<figure><img src="../img/view-side.webp" width="800" height="400" loading="lazy" alt="Збоку"><figcaption>Збоку</figcaption></figure>
+<figure><img src="../img/view-nose.webp" width="800" height="400" loading="lazy" alt="Перед зблизька"><figcaption>Перед зблизька</figcaption></figure>
+<figure><img src="../img/view-wheel.webp" width="800" height="400" loading="lazy" alt="Колесо зблизька"><figcaption>Колесо зблизька</figcaption></figure>
+</div>
+</section>
+
+<section class="band night pick" id="pick">
+<h2>Оберіть улюблене, усі вже ваші</h2><p>Від маленького міського авто до великого пікапа: усі відкриті одразу й мають кілька кольорів на вибір. Спробуйте три тут, а решта чекає у грі.</p>
+<div class="types" role="group" aria-label="Авто"><button type="button" data-car="sportsuv" aria-pressed="true">Спортивний SUV</button><button type="button" data-car="rally" aria-pressed="false">Ралійне авто</button><button type="button" data-car="coupe" aria-pressed="false">Спорткар</button></div>
+<img src="../img/car-sportsuv-royal_purple.webp" width="1000" height="503" loading="lazy" alt="Спортивний SUV" id="carpic">
+<div class="paints" role="group" aria-label="Колір"></div>
+</section>
+
+<section class="band">
+<h2>Кожен салон інший</h2><p>Зберіть сміття, пропилососьте крихти, почистьте шкіру піною, протріть панель і скло. Під час роботи можна роздивлятися весь салон.</p>
+<div class="grid mix">
+<figure><img src="../img/cabin-leather.webp" width="1400" height="770" loading="lazy" alt="Щітка з піною чистить фіолетове шкіряне сидіння"><figcaption>Піна повертає колір фіолетовій шкірі спортивного SUV.</figcaption></figure>
+<figure><img src="../img/cabin-vacuum.webp" width="1200" height="800" loading="lazy" alt="Пилосос на ралійному сидінні з жовтими ременями"><figcaption>Жодної крихти, навіть біля ременів.</figcaption></figure>
+<figure><img src="../img/cabin-rally.webp" width="1026" height="684" loading="lazy" alt="Чиста панель ралійного авто з жовтими деталями й каркасом безпеки"><figcaption>Каркас безпеки й жовті деталі в ралійному авто.</figcaption></figure>
+</div>
+</section>
+
+<section class="band mist">
+<h2>А тепер відкрийте капот</h2><p>Моторний відсік у кожного авто теж свій. Приберіть листя, накрийте електрику, знежирте, почистьте щіткою, ополосніть, висушіть і обробіть пластик. Потягніть повзунок.</p>
+<div class="compare" id="compare">
+<img src="../img/engine-before.webp" width="1600" height="887" loading="lazy" alt="Синій моторний відсік у пилу, мастилі й листі">
+<img src="../img/engine-after.webp" width="1600" height="887" loading="lazy" alt="Той самий відсік, чистий, із жовтим двигуном">
+<input type="range" min="0" max="100" value="50" aria-label="Порівняти моторний відсік до і після чищення">
+</div>
+<div class="ends" aria-hidden="true"><span>До</span><span>Після</span></div>
+</section>
+
+<section class="band">
+<h2>Облаштуйте гараж на свій смак</h2><p>Кожна робота приносить зірки. У зірковому магазині на них можна отримати 30 речей: кольорові піни, кращі щітки, полірувальну машинку, керамічний віск, нові роботи й новий вигляд усього гаража. Підлога, лампи на стелі й світлові сцени змінюють і відблиски на авто. Ось чотири варіанти, решту відкриєте в грі.</p>
+<div class="grid four">
+<figure><img src="../img/scene-neon.webp" width="900" height="600" loading="lazy" alt="Неонова ніч"><figcaption>Неонова ніч</figcaption></figure>
+<figure><img src="../img/scene-golden.webp" width="900" height="600" loading="lazy" alt="Золота година"><figcaption>Золота година</figcaption></figure>
+<figure><img src="../img/floor-checker.webp" width="900" height="600" loading="lazy" alt="Шахова плитка"><figcaption>Шахова плитка</figcaption></figure>
+<figure><img src="../img/ceiling-star.webp" width="900" height="600" loading="lazy" alt="Стеля: зірка"><figcaption>Стеля: зірка</figcaption></figure>
+</div>
+</section>
+
+<section class="band mist">
+<h2>Тримайте, як вам зручно</h2><p>На iPhone грайте горизонтально, вертикально або дозвольте грі повертатися разом із телефоном. Це можна змінити в налаштуваннях навіть посеред миття. На iPad гра сама повертається так, як ви його тримаєте.</p>
+<div class="screens">
+<figure><img src="../img/screen-landscape.webp" width="1100" height="506" loading="lazy" alt="Гра на iPhone горизонтально: спортивний SUV у піні"><figcaption>iPhone горизонтально</figcaption></figure>
+<figure><img src="../img/screen-portrait.webp" width="640" height="1391" loading="lazy" alt="Гра на iPhone вертикально: салон ралійного авто"><figcaption>iPhone вертикально</figcaption></figure>
+<figure><img src="../img/screen-ipad.webp" width="1100" height="825" loading="lazy" alt="Гра на iPad: помаранчевий спорткар, чистий і блискучий"><figcaption>iPad: більше місця для авто</figcaption></figure>
+<figure><img src="../img/screen-settings.webp" width="640" height="1391" loading="lazy" alt="Сторінка налаштувань: звук, складність, режим для лівші, напрямок екрана"><figcaption>Звук, складність і екран на одній сторінці</figcaption></figure>
+</div>
+</section>
+
+<section class="facts">
+<h2>Варто знати</h2>
+<dl>
+<dt>Ціна</dt><dd>Безплатно, без покупок у грі. Зірки заробляють у грі, за гроші вони не продаються.</dd>
+<dt>Етапи</dt><dd>22 у трьох роботах: десять зовні, п’ять у салоні, сім під капотом.</dd>
+<dt>Звук і дотик</dt><dd>У кожного інструмента власний звук, на iPhone ще й вібрація, а також спокійна музика й голос, який підказує.</dd>
+<dt>Ваш темп</dt><dd>Без зворотного відліку. Легко, нормально або складно, а підказка сама знайде пропущене місце.</dd>
+<dt>Для всіх</dt><dd>Режим для лівші та субтитри.</dd>
+<dt>Офлайн</dt><dd>Не потрібні ні інтернет, ні обліковий запис.</dd>
+<dt>Конфіденційність</dt><dd>Дані не збираються. <a href="privacy.html">Політика конфіденційності</a>.</dd>
+<dt>Мови</dt><dd>Англійська та українська.</dd>
+<dt>Потрібно</dt><dd>iPhone або iPad з iOS 17 чи новішою.</dd>
+</dl>
+</section>
+<script>
+var CARS = {"sportsuv":[["royal_purple","#5c2b96"],["sunset_orange","#b8480f"],["pearl_white","#e6e4de"],["jet_black","#0b0c0e"]],"rally":[["rally_blue","#1b4aa3"],["racing_yellow","#d9a406"],["pearl_white","#e6e4de"],["deep_red","#8e0e12"]],"coupe":[["sunset_orange","#b8480f"],["deep_red","#8e0e12"],["racing_yellow","#d9a406"],["ocean_blue","#2a4c88"]]}, PAINTS = {"pearl_white":"Перлинно-білий","jet_black":"Чорний","ocean_blue":"Синій океан","deep_red":"Темно-червоний","sunset_orange":"Помаранчевий","racing_yellow":"Жовтий","royal_purple":"Фіолетовий","rally_blue":"Ралійний синій"}, IMG = "../img/";
+</script>
+<script src="../game.js"></script>
+</main>
+<footer class="foot"><p>© 2026 Ros Stef</p><p><a href="mailto:rosstefbin@icloud.com">rosstefbin@icloud.com</a></p><p><a href="../../uk/index.html">Усі застосунки</a></p></footer>
+</body>
+</html>
