@@ -1,0 +1,22 @@
+/* Tiler Simulator 3D. Loaded after the shared style.css. Pictures are laid like tiles, with an even joint between them. */
+:root { --teal: #0e7480; --joint: #c9cdca; --plaster: #f1f1ee; }
+.lay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 32px clamp(28px, 6vw, 88px); align-items: center; padding: 28px var(--edge) 64px; }
+.lay h1 { font-size: clamp(2.25rem, 5.6vw, 4rem); font-weight: 800; }
+.lay p { font-size: 1.1875rem; margin-top: 20px; }
+.lay .soon { background: var(--teal); color: #fff; border-radius: 4px; font-size: 1.0625rem; }
+.lay .compare { margin-top: 0; border-radius: 4px; }
+.compare input::-webkit-slider-thumb { background: var(--teal); }
+.compare input::-moz-range-thumb { background: var(--teal); }
+.plaster { background: var(--plaster); }
+.wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 6px; margin-top: 28px; background: var(--joint); }
+.wall figure { background: #fff; display: flex; flex-direction: column; }
+.wall img { border-radius: 0; aspect-ratio: 1; }
+.wall figcaption { margin: 0; padding: 12px 14px 16px; color: var(--ink); }
+.wall strong { display: block; font-family: var(--round); font-size: 1.125rem; }
+.wall.low img { aspect-ratio: 4 / 3; }
+@media (max-width: 760px) {
+  .lay { grid-template-columns: 1fr; padding-bottom: 40px; }
+  .lay .pair { max-width: 420px; }
+  .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; }
+  .wall figcaption { padding: 10px 10px 14px; }
+}
