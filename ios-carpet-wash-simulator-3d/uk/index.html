@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpet Wash Simulator 3D</title>
+<meta name="description" content="Спокійна 3D-гра про миття килимів для iPhone. Шланг, піна, щітка і згін повертають візерунок. Безплатно, офлайн, без збору даних.">
+<link rel="canonical" href="https://stefrostik.github.io/ios-carpet-wash-simulator-3d/uk/">
+<link rel="alternate" hreflang="en" href="https://stefrostik.github.io/ios-carpet-wash-simulator-3d/">
+<link rel="alternate" hreflang="uk" href="https://stefrostik.github.io/ios-carpet-wash-simulator-3d/uk/">
+<meta property="og:title" content="Carpet Wash Simulator 3D">
+<meta property="og:description" content="Спокійна 3D-гра про миття килимів для iPhone. Шланг, піна, щітка і згін повертають візерунок. Безплатно, офлайн, без збору даних.">
+<meta property="og:image" content="https://stefrostik.github.io/ios-carpet-wash-simulator-3d/img/share.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../carpet.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="../uk/index.html"><img src="../icon.png" alt="" width="42" height="42">Carpet Wash Simulator 3D</a>
+<nav aria-label="Сторінки"><a href="../uk/index.html" aria-current="page">Гра</a><a href="../uk/support.html">Підтримка</a><a href="../uk/privacy.html">Конфіденційність</a><a href="../uk/terms.html">Умови</a><a href="../index.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<div class="hero" id="wash">
+<img id="clean" src="../img/wash-clean.webp" width="1800" height="857" alt="Чистий червоний перський килим на підлозі гаража-мийки">
+<canvas id="mud" width="1800" height="857" data-src="../img/wash-dirty.webp" aria-hidden="true"></canvas>
+<button type="button" id="washall" hidden data-dirty="Забруднити знову">Помити за мене</button>
+</div>
+
+<section class="intro">
+<h1>Десь там є килим</h1>
+<p>Потріть картинку вгорі. У Carpet Wash Simulator 3D бруд сходить так само: саме там, де ви працюєте. Спокійна гра для iPhone про страшенно брудні килими, багато піни й дуже приємний згін.</p>
+<p class="soon">Незабаром в App Store</p>
+<!-- After the release: replace the line above with a link to the App Store page. -->
+</section>
+
+<section class="band">
+<h2>З кожним рухом видно більше візерунка</h2><p>Намочіть килим, покрийте піною, потріть щіткою і смуга за смугою зженіть брудну воду. Якщо вона ще коричнева, повторіть.</p>
+<div class="grid four tall">
+<figure><img src="../img/step-hose.webp" width="590" height="984" loading="lazy" alt="Струмінь води мочить брудний килим"><figcaption>Від води засохлий бруд темнішає, а підлогу заливає.</figcaption></figure>
+<figure><img src="../img/step-foam.webp" width="590" height="984" loading="lazy" alt="Біла піна на мокрому килимі"><figcaption>Спершу шампунь, потім щітка.</figcaption></figure>
+<figure><img src="../img/step-pull.webp" width="590" height="984" loading="lazy" alt="Згін знімає піну з візерунчастого килима"><figcaption>Згін лишає за собою чисту смугу.</figcaption></figure>
+<figure><img src="../img/step-floor.webp" width="590" height="984" loading="lazy" alt="Згін жене калюжі підлогою гаража"><figcaption>А тоді зженіть воду з підлоги у водостоки.</figcaption></figure>
+</div>
+</section>
+
+<section class="band mist">
+<h2>Іноді самої води замало</h2><p>Вино, мастило, жуйка й чорнило потребують кожне свого засобу й трохи часу. Пісок спершу треба зібрати пилососом, і часом у ньому трапляється щось блискуче.</p>
+<div class="grid four tall">
+<figure><img src="../img/stain-wedding.webp" width="590" height="984" loading="lazy" alt="Пляшка із засобом над винною плямою на сучасному килимі"><figcaption>Вино, мастило й жуйка: весілля вдалося.</figcaption></figure>
+<figure><img src="../img/sand.webp" width="590" height="984" loading="lazy" alt="Пилосос на засипаному піском килимі"><figcaption>З цим килимом додому приїхало пів пляжу.</figcaption></figure>
+<figure><img src="../img/before.webp" width="590" height="997" loading="lazy" alt="Червоний килим на сушарці, наполовину чистий, наполовину брудний"><figcaption>Проведіть пальцем і порівняйте до і після.</figcaption></figure>
+<figure><img src="../img/dry-runner.webp" width="590" height="997" loading="lazy" alt="Темно-зелена доріжка з листям на сушарці"><figcaption>Потім килим сохне на стійці.</figcaption></figure>
+</div>
+</section>
+
+<section class="band night">
+<h2>Десять замовників, десять історій</h2><p>Затоплений підвал, пес, який не зізнається, старий театр. Мийте їхні килими, заробляйте зірки й міняйте насадку, піну, щітку чи згін, коли захочете.</p>
+<div class="grid four tall">
+<figure><img src="../img/dry-kids.webp" width="590" height="997" loading="lazy" alt="Дитячий килим із веселкою на сушарці"><figcaption>Той самий, після гри в болото.</figcaption></figure>
+<figure><img src="../img/dry-kilim.webp" width="590" height="997" loading="lazy" alt="Помаранчево-синій килим на сушарці"><figcaption>Гладкий килим із чітким візерунком.</figcaption></figure>
+<figure><img src="../img/dry-modern.webp" width="590" height="997" loading="lazy" alt="Сучасний килим з арками на сушарці"><figcaption>Чисті форми, коли нарешті чисті.</figcaption></figure>
+</div>
+</section>
+
+<section class="facts">
+<h2>Варто знати</h2>
+<dl>
+<dt>Ціна</dt><dd>Безплатно, без покупок у грі. Зірки заробляють грою, за гроші їх не продають.</dd>
+<dt>Ваш темп</dt><dd>Без відліку часу. Легка, звичайна складність або профі, на перших двох є підказки.</dd>
+<dt>Мінііграми</dt><dd>Шість коротких головоломок між етапами. Їх можна пропускати або вимкнути.</dd>
+<dt>Офлайн</dt><dd>Не потрібні ні інтернет, ні обліковий запис.</dd>
+<dt>Конфіденційність</dt><dd>Гра не збирає даних. <a href="privacy.html">Політика конфіденційності</a>.</dd>
+<dt>Мови</dt><dd>Українська та англійська.</dd>
+<dt>Потрібно</dt><dd>iPhone з iOS 17 або новішою.</dd>
+</dl>
+</section>
+<script src="../game.js"></script>
+</main>
+<footer class="foot"><p>© 2026 Ros Stef</p><p><a href="mailto:rosstefbin@icloud.com">rosstefbin@icloud.com</a></p><p><a href="../../uk/index.html">Усі застосунки</a></p></footer>
+</body>
+</html>

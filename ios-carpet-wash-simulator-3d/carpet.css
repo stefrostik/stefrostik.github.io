@@ -1,0 +1,4 @@
+/* Only what the carpet game needs on top of the shared style.css. */
+.tall img { aspect-ratio: 59 / 90; object-position: 50% 45%; }
+.hero img, .hero canvas { object-position: 50% 50%; }
+mark { background: var(--sponge); color: var(--ink); padding: 2px 8px; border-radius: 6px; }
